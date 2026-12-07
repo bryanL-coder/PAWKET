@@ -19,7 +19,7 @@ export const HomeTab = ({ language = 'zh-HK' }) => {
   const t = getCopy(language);
   const langMeta = getLanguageMeta(language);
 
-  const [inputMode, setInputMode] = useState('MANUAL');
+  const [inputMode, setInputMode] = useState('VOICE');
   const [aiPrompt, setAiPrompt] = useState('');
   const [aiFeedback, setAiFeedback] = useState('');
 
